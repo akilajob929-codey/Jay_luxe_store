@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JAY LUXÈ - Luxury Streetwear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>JAY LUXÈ 🖤</h1>
+  <p>Luxury Streetwear for the bold</p>
+</header>
+
+<section class="products">
+
+  <div class="card">
+    <img src="images/hoodie.jpg">
+    <h3>Black Hoodie</h3>
+    <p>₦25,000</p>
+    <button onclick="buy('Black Hoodie')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/tshirt.jpg">
+    <h3>Premium T-Shirt</h3>
+    <p>₦12,000</p>
+    <button onclick="buy('Premium T-Shirt')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="images/trouser.jpg">
+    <h3>Cargo Pants</h3>
+    <p>₦20,000</p>
+    <button onclick="buy('Cargo Pants')">Buy Now</button>
+  </div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
