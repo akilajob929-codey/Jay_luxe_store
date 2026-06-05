@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAY LUXÈ | Luxury Fashion</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050b18;
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:2rem;
+font-weight:bold;
+color:#d4af37;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1507679799987-c73779587ccf');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:4rem;
+color:#d4af37;
+}
+
+.hero-content p{
+font-size:1.3rem;
+margin:20px 0;
+}
+
+.btn{
+background:#d4af37;
+color:#000;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+color:#d4af37;
+margin-bottom:50px;
+}
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:#101b33;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.card h3{
+padding:20px;
+text-align:center;
+}
+
+.order-form{
+max-width:700px;
+margin:auto;
+background:#101b33;
+padding:40px;
+border-radius:20px;
+}
+
+input, textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#d4af37;
+border:none;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+background:#000814;
+padding:40px;
+text-align:center;
+}
+
+.gold{
+color:#d4af37;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">JAY LUXÈ</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#order">Order</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>JAY LUXÈ</h1>
+<p>Luxury Fashion For Men & Women</p>
+<a href="#gallery" class="btn">Explore Collection</a>
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About JAY LUXÈ</h2>
+
+<div class="about">
+We offer premium suits, hoodies, polos, shirts, footwear,
+vintage collections and luxury fashion accessories.
+Designed for customers who appreciate elegance,
+comfort and modern style.
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">Featured Collections</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f">
+<h3>Luxury Suits</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<h3>Premium Hoodies</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<h3>Luxury Footwear</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="order">
+
+<h2 class="title">Place an Order</h2>
+
+<form class="order-form">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="text" placeholder="Product Interested In">
+
+<textarea rows="5" placeholder="Your Order Details"></textarea>
+
+<button type="submit">Submit Order</button>
+
+</form>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="about">
+<p>Email: akilajob929@gmail.com</p>
+<p>WhatsApp: 09124340415</p>
+<p>Instagram: @jay_luxe</p>
+<p>Facebook: Jay Luxe</p>
+<p>TikTok: Jay Luxe</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 <span class="gold">JAY LUXÈ</span>. Luxury Fashion Brand.</p>
+</footer>
+
+</body>
+</html>
